@@ -39,7 +39,7 @@ Built strictly according to the **RoadAware — Landing Page Build Spec**.
   8. **Testimonials:**
      - 3 driver feedback cards (daily commuter, fleet driver, truck driver).
   9. **Team Grid:**
-     - Ayush Rajput (Founder & Tech Lead) and team with grayscale-to-color hover transition and LinkedIn links.
+     - Engineering and leadership team with grayscale-to-color hover transition and LinkedIn links.
   10. **Accessible FAQ Accordion:**
       - All 8 specified questions using `<button aria-expanded>` with smooth expanding transitions and rotating indicator.
   11. **Final Call-to-Action:**
