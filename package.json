@@ -1,0 +1,12 @@
+{
+  "name": "roadaware-website",
+  "version": "1.0.0",
+  "description": "RoadAware — Real-Time Road Hazard & Accident Alerts Landing Page",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["road-safety", "iot", "ai", "landing-page"],
+  "author": "Ayush Rajput",
+  "license": "MIT"
+}
