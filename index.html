@@ -1,279 +1,41 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>RoadAware: One AI System. Every Hazard.</title>
-<meta name="description" content="RoadAware is AI-powered roadside hazard detection and driver warning infrastructure for highways. Detect. Understand. Warn.">
-<link rel="icon" href="assets/logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<nav class="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top"><img src="assets/logo.jpg" alt="" width="36" height="36"><span>Road<b>Aware</b></span></a>
-    <ul class="links">
-      <li><a href="#problem">Problem</a></li>
-      <li><a href="#footage">Use cases</a></li>
-      <li><a href="#system">How it works</a></li>
-      <li><a href="#prototype">Prototype</a></li>
-      <li><a href="#logic">Warning logic</a></li>
-      <li><a href="#founder">Founder</a></li>
-    </ul>
-    <a class="pill" href="#contact">Contact</a>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <p class="eyebrow">Highway safety infrastructure</p>
-    <h1>One AI System.<br><span class="accent">Every Hazard.</span></h1>
-    <p class="lede">Detects danger. Warns drivers in time.</p>
-    <div class="btns">
-      <a class="btn" href="#system">See how it works</a>
-      <a class="btn btn-dark" href="#contact">Contact us</a>
-    </div>
-    <figure class="hero-img">
-      <img src="assets/wildlife.jpg" alt="RoadAware pole beside a highway with a deer approaching the carriageway" width="1280" height="720">
-      <figcaption class="mono">Concept render · illustrative</figcaption>
-    </figure>
-    <ul class="hazard-strip">
-      <li>Stopped vehicles</li><li>Wildlife</li><li>Pedestrians</li><li>Low visibility</li>
-    </ul>
-  </div>
-</header>
-
-<section id="problem" class="sec">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">The problem</p>
-      <h2>Highways can't warn you.</h2>
-      <p>Danger ahead usually shows up too late.</p>
-    </div>
-    <div class="grid2">
-      <article class="card">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 17v2M18 17v2M4 13l2-6h12l2 6v4H4z"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg>
-        <h3>Stopped vehicles</h3>
-        <p>Vehicles stopped on the carriageway or debris on the road.</p>
-      </article>
-      <article class="card">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="6" r="2"/><circle cx="16" cy="6" r="2"/><circle cx="5" cy="11" r="1.6"/><circle cx="19" cy="11" r="1.6"/><path d="M12 11c-3 0-5 4-5 6s2 3 5 3 5-1 5-3-2-6-5-6z"/></svg>
-        <h3>Wildlife</h3>
-        <p>Animals crossing or standing on the road at night.</p>
-      </article>
-      <article class="card">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M9 21l2-6 3 3v3M11 15l1-6 4 3h3M12 9l-4 2-1 3"/></svg>
-        <h3>Pedestrians</h3>
-        <p>People walking on or crossing the road.</p>
-      </article>
-      <article class="card">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
-        <h3>Low visibility</h3>
-        <p>Fog, darkness and poor light on the road ahead.</p>
-      </article>
-    </div>
-
-    <div class="stats">
-      <div><b>1,77,175</b><span>road deaths in 2024, from 4,87,707 accidents</span></div>
-      <div><b>36.6%</b><span>of those deaths were on National Highways (64,772)</span></div>
-      <div><b>3.14%</b><span>of GDP, a modelled economic cost from a MoRTH-commissioned study</span></div>
-    </div>
-    <p class="fine mono">Figures from the RoadAware founder deck. The GDP share is an extrapolated estimate, not government spending.</p>
-  </div>
-</section>
-
-<section id="footage" class="sec">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Use cases</p>
-      <h2>See it in action.</h2>
-      <p>Four short concept clips of RoadAware poles detecting a hazard and warning drivers.</p>
-    </div>
-    <div class="clips">
-      <figure class="clip">
-        <video controls preload="none" playsinline poster="assets/clip-1.jpg" src="assets/clip-1.mp4"></video>
-        <figcaption><span>Stopped vehicle ahead</span><em class="mono">01</em></figcaption>
-      </figure>
-      <figure class="clip">
-        <video controls preload="none" playsinline poster="assets/clip-2.jpg" src="assets/clip-2.mp4"></video>
-        <figcaption><span>Speed warning</span><em class="mono">02</em></figcaption>
-      </figure>
-      <figure class="clip">
-        <video controls preload="none" playsinline poster="assets/clip-3.jpg" src="assets/clip-3.mp4"></video>
-        <figcaption><span>Driver view</span><em class="mono">03</em></figcaption>
-      </figure>
-      <figure class="clip">
-        <video controls preload="none" playsinline poster="assets/clip-4.jpg" src="assets/clip-4.mp4"></video>
-        <figcaption><span>Roadside LED alert</span><em class="mono">04</em></figcaption>
-      </figure>
-    </div>
-
-    <div class="ai">
-      <figure>
-        <img src="assets/ai-animal.jpg" alt="AI output: animal on the carriageway, tracked and risk-scored" loading="lazy">
-        <figcaption class="mono">Simulation · AI output: animal on road</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/ai-pedestrian.jpg" alt="AI output: pedestrians detected with critical-risk scoring" loading="lazy">
-        <figcaption class="mono">Simulation · AI output: pedestrians</figcaption>
-      </figure>
-    </div>
-    <p class="fine mono">Concept simulations, not live-road recordings. Live-road field validation is pending.</p>
-  </div>
-</section>
-
-<section id="system" class="sec">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">How it works</p>
-      <h2>From sensing to warning.</h2>
-      <p>Four building blocks, each with its status today.</p>
-    </div>
-    <div class="grid2">
-      <article class="card">
-        <span class="num mono">01</span>
-        <h3>Intelligent pole</h3>
-        <p>Solar-assisted pole housing cameras and sensing.</p>
-        <span class="tag mono">Under development</span>
-      </article>
-      <article class="card">
-        <span class="num mono">02</span>
-        <h3>Edge AI</h3>
-        <p>Detection, tracking, context and risk scoring.</p>
-        <span class="tag tag-ok mono">Demonstrated</span>
-      </article>
-      <article class="card">
-        <span class="num mono">03</span>
-        <h3>LED warning</h3>
-        <p>Roadside light alerts to approaching drivers.</p>
-        <span class="tag tag-ok mono">Demonstrated</span>
-      </article>
-      <article class="card">
-        <span class="num mono">04</span>
-        <h3>Cloud platform</h3>
-        <p>Event logging, monitoring and analytics.</p>
-        <span class="tag mono">Planned</span>
-      </article>
-    </div>
-    <div class="callout">
-      <p><b class="accent">An object is not a hazard.</b> Position, movement and surroundings are assessed before an alert fires.</p>
-    </div>
-    <figure class="wide">
-      <img src="assets/hero-network.jpg" alt="Aerial concept of a RoadAware pole network along a highway" loading="lazy" width="1600" height="900">
-      <figcaption class="mono">Concept render · pole network along a highway</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="prototype" class="sec">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Prototype</p>
-      <h2>The foundation for a field-tested MVP.</h2>
-    </div>
-    <div class="grid2 proto">
-      <article class="card">
-        <h3>What we have demonstrated</h3>
-        <ul class="ticks">
-          <li>Animal, pedestrian and vehicle detection</li>
-          <li>Object tracking and context-based risk scoring</li>
-          <li>Structured hazard event logs</li>
-          <li>Physical pole with LED warning (bench)</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3>What we will validate</h3>
-        <ul class="ticks ticks-open">
-          <li>Detection accuracy on live roads, day and night</li>
-          <li>False-alert rate and alert latency</li>
-          <li>End-to-end AI to LED integration</li>
-          <li>Uptime, weather and power resilience</li>
-        </ul>
-      </article>
-    </div>
-    <figure class="proto-pole">
-      <img src="assets/prototype-pole.jpg" alt="Bench prototype of the RoadAware pole with a red LED" loading="lazy">
-      <figcaption class="mono">Pole + LED prototype</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="logic" class="sec">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Warning logic · Proposed</p>
-      <h2>Warns like a railway signal.</h2>
-      <p>The multi-aspect signalling of Indian Railways, adapted for highways.</p>
-    </div>
-    <div class="signals">
-      <article class="card sig">
-        <span class="lamp" style="--c:#2e9b5a"></span>
-        <h3>Green <small>Proceed</small></h3>
-        <p>No relevant hazard in the monitored zone. Continue at permitted speed, stay attentive.</p>
-      </article>
-      <article class="card sig">
-        <span class="lamp" style="--c:#e8b923"></span>
-        <h3>Single yellow <small>Caution</small></h3>
-        <p>A potential hazard near the zone. Reduce speed and prepare for a restriction ahead.</p>
-      </article>
-      <article class="card sig">
-        <span class="lamp lamp-2" style="--c:#e8b923"></span>
-        <h3>Double yellow <small>Attention</small></h3>
-        <p>A higher-risk situation is developing. Slow further and prepare to stop.</p>
-      </article>
-      <article class="card sig">
-        <span class="lamp" style="--c:#d43c3c"></span>
-        <h3>Red <small>Stop / Danger</small></h3>
-        <p>A critical hazard in the zone. Stop before it, at a safe point, when conditions permit.</p>
-      </article>
-    </div>
-    <p class="fine mono">Poles warn traffic approaching the hazard; the other direction is alerted only if relevant. Thresholds are subject to controlled testing and field validation.</p>
-  </div>
-</section>
-
-<section id="founder" class="sec">
-  <div class="wrap">
-    <div class="founder card">
-      <div class="who">
-        <img src="assets/founder.jpg" alt="Gyan Sharma" width="172" height="180" loading="lazy">
-        <b>Gyan Sharma</b>
-        <span>Founder &amp; Chief Architect</span>
-        <small>4th-year B.Tech CSE (AI &amp; ML), Gwalior, Madhya Pradesh</small>
-      </div>
-      <div class="story">
-        <p class="eyebrow">About the founder · February 2025</p>
-        <h2>One road accident inspired a bigger question.</h2>
-        <p>My father was returning home at night when a cow suddenly appeared on a poorly lit road, and he was in an accident. It raised one question: why don't our roads have a system that detects such hazards and warns approaching drivers?</p>
-        <p>What began as an effort to reduce animal-related accidents grew into a broader intelligent highway safety concept.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="sec contact">
-  <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <h2>Let's make every kilometre <span class="accent">smarter and safer.</span></h2>
-    <p>Talk to us about pilots, partnerships and road safety.</p>
-    <div class="mail">
-      <a id="em" href="mailto:roadaware.contact@gmail.com">roadaware.contact@gmail.com</a>
-      <button id="cp" type="button">Copy</button>
-    </div>
-    <p class="hi">हादसों से पहले, RoadAware.</p>
-  </div>
-</section>
-
-<footer class="foot">
-  <div class="wrap foot-in">
-    <span class="brand"><img src="assets/logo.jpg" alt="" width="28" height="28"><span>Road<b>Aware</b></span></span>
-    <span class="mono">Detect. Understand. Warn.</span>
-  </div>
-</footer>
-
-<script src="script.js"></script>
-</body>
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173D22" />
+    <title>RoadAware — One Step Ahead of Highway Accidents</title>
+    <meta
+      name="description"
+      content="Solar-powered two-faced median poles detect highway hazards early, warn approaching lanes via directional LEDs, and route alerts in ~1 second."
+    />
+    <link rel="canonical" href="https://roadaware-a6lh.vercel.app" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RoadAware" />
+    <meta property="og:title" content="RoadAware — One Step Ahead of Highway Accidents" />
+    <meta
+      property="og:description"
+      content="Solar-powered two-faced median poles, Virtual Block Signaling for highways, and automated multi-agency emergency routing within about 1 second."
+    />
+    <meta property="og:url" content="https://roadaware-a6lh.vercel.app" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="RoadAware — One Step Ahead of Highway Accidents" />
+    <meta
+      name="twitter:description"
+      content="Solar-powered two-faced median poles, Virtual Block Signaling for highways, and automated multi-agency emergency routing within about 1 second."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white text-[#334155] antialiased selection:bg-[#3D7A37]/15 selection:text-[#0E273C]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>

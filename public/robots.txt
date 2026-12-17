@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://roadaware-a6lh.vercel.app/sitemap.xml

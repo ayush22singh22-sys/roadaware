@@ -1,0 +1,17 @@
+{
+  "name": "RoadAware",
+  "short_name": "RoadAware",
+  "description": "One step ahead of accidents. Solar-powered two-faced median poles and Virtual Block Signaling for highways.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#173D22",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
